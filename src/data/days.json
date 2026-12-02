@@ -1322,6 +1322,7 @@
  "07-03": {
   "patron": "printerleak",
   "others": [
+   "master-key",
    "stealtooth"
   ]
  },
@@ -1423,6 +1424,7 @@
    "stuxnet-lnk",
    "rpc-dcom",
    "badpower",
+   "badpack",
    "golden-dmsa",
    "hollowbyte"
   ]
@@ -1664,7 +1666,8 @@
    "copyescape",
    "flip-feng-shui",
    "powerhook",
-   "nuit"
+   "nuit",
+   "bad-query"
   ]
  },
  "08-11": {
@@ -2149,7 +2152,9 @@
  },
  "10-11": {
   "patron": "dual-ec-drbg",
-  "others": []
+  "others": [
+   "malloc-maleficarum"
+  ]
  },
  "10-12": {
   "patron": "ghostpat",
@@ -2168,6 +2173,7 @@
   "others": [
    "pixnapping",
    "bad-neighbor",
+   "paint2shell",
    "ping-of-death-2020",
    "text4shell",
    "rebirthday-attack",
@@ -2233,8 +2239,8 @@
   "patron": "trojan-source",
   "others": [
    "single-packet-attack",
-   "boundhook",
-   "ghostshares"
+   "ghostshares",
+   "boundhook"
   ]
  },
  "10-19": {
@@ -2274,6 +2280,7 @@
  "10-23": {
   "patron": "duhk",
   "others": [
+   "opcgate",
    "deceptive-delight"
   ]
  },
@@ -2344,6 +2351,7 @@
    "risk-station",
    "bleedingbit",
    "braktooth",
+   "trustedhive",
    "oobpci",
    "badrecovery",
    "cosmiss"
@@ -2358,18 +2366,26 @@
  },
  "11-03": {
   "patron": "deck-mate-2",
-  "others": []
+  "others": [
+   "cwp2shell"
+  ]
  },
  "11-04": {
   "patron": "certpotato",
   "others": [
    "tls-renegotiation",
-   "lidattack"
+   "lidattack",
+   "thisbash"
   ]
  },
  "11-05": {
   "patron": "hackedgpt",
-  "others": []
+  "others": [
+   "sshole",
+   "trustfall-2",
+   "ghostmap",
+   "office-party"
+  ]
  },
  "11-06": {
   "patron": "pentium-f00f",
@@ -2386,19 +2402,29 @@
  "11-08": {
   "patron": "thrangrycat",
   "others": [
-   "webexec"
+   "skyfall",
+   "able2shell",
+   "webexec",
+   "worse-query"
   ]
  },
  "11-09": {
   "patron": "starkbank-ecdsa",
-  "others": []
+  "others": [
+   "bluephishing"
+  ]
  },
  "11-10": {
   "patron": "platypus",
   "others": [
    "avgater",
+   "icm2shell",
+   "fortinet2shell",
+   "proxygate",
    "masque-attack",
-   "sleep-attack"
+   "sleep-attack",
+   "lazarus",
+   "signdrop"
   ]
  },
  "11-11": {
@@ -2407,12 +2433,17 @@
    "mistune",
    "winshock",
    "checksum",
-   "cream"
+   "cream",
+   "4everable2shell",
+   "agent2shell"
   ]
  },
  "11-12": {
   "patron": "TAA",
   "others": [
+   "staleus",
+   "sapbleed",
+   "forgeptr",
    "ghost-potato",
    "modeleak"
   ]
@@ -2441,26 +2472,34 @@
  "11-15": {
   "patron": "sqlol",
   "others": [
+   "noisytcp",
    "pcspoof"
   ]
  },
  "11-16": {
   "patron": "smashex",
   "others": [
+   "mior",
    "carsblues",
-   "koffee"
+   "koffee",
+   "function-pointer-cache-hijacking"
   ]
  },
  "11-17": {
   "patron": "credmanifest",
   "others": [
+   "upload2shell",
+   "java4shell",
    "mic-e-mouse",
-   "supapwn"
+   "supapwn",
+   "sign2shell"
   ]
  },
  "11-18": {
   "patron": "amnesia",
   "others": [
+   "nginx2root",
+   "nginx2shell",
    "smbea",
    "smgea",
    "syncjacking"
@@ -2469,8 +2508,11 @@
  "11-19": {
   "patron": "payday",
   "others": [
+   "phpaftershell",
    "r-u-dead-yet",
-   "villainnet"
+   "villainnet",
+   "fastunlock",
+   "ruby2shell"
   ]
  },
  "11-20": {
@@ -2501,19 +2543,28 @@
  },
  "11-24": {
   "patron": "badmalloc",
-  "others": []
+  "others": [
+   "fail2install",
+   "ghost-feeds"
+  ]
  },
  "11-25": {
   "patron": "shambles",
-  "others": []
+  "others": [
+   "nfs2root",
+   "weight2shell"
+  ]
  },
  "11-26": {
   "patron": "retspill",
   "others": [
+   "oempocalypse",
+   "tortilla",
    "port-fail",
    "flowbreaking",
    "epilepticar",
-   "hashjack"
+   "hashjack",
+   "4http2shell"
   ]
  },
  "11-27": {
@@ -2534,7 +2585,9 @@
   "patron": "bleichenbachers-cat",
   "others": [
    "naptha",
-   "printing-shellz"
+   "printing-shellz",
+   "usb2shell",
+   "composer2shell"
   ]
  },
  "12-01": {
