@@ -39,6 +39,13 @@ const section =
   : langSeg === lang && (/^\d\d-\d\d$/.test(first) || calendarPages.includes(first)) ? 'calendar'
   : null;
 const fullTitle = title ? `${title} · ${s.siteTitle}` : s.siteTitle;
+// "Report an error" opens a new GitHub issue already filled in with this page's title and address.
+const reportUrl =
+  'https://github.com/danieleparazza/frati-patchatori/issues/new?' +
+  new URLSearchParams({
+    title: `${s.reportTitle} ${title ?? s.siteTitle}`,
+    body: `${s.reportBody}: ${pageUrl}\n\n${s.reportWhat}\n\n`,
+  });
 ---
 
 <!doctype html>
@@ -112,6 +119,7 @@ const fullTitle = title ? `${title} · ${s.siteTitle}` : s.siteTitle;
         <a href="https://github.com/CVEProject/cvelistV5">CVE List</a>.
       </p>
       <p>{s.footerAi}</p>
+      <p><a class="report" href={reportUrl} rel="nofollow">{s.reportError}</a></p>
       <p>
         {s.footerLicense} · <a href="https://github.com/danieleparazza/frati-patchatori">github.com/danieleparazza/frati-patchatori</a> · <a href="/api/">API</a>
       </p>
