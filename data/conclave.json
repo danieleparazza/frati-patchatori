@@ -1,6 +1,10 @@
 {
   "$comment": "Conclave state, written by scripts/conclave.mjs: the year being elected, its GitHub Discussion, and status (open, closed, elected).",
-  "year": null,
-  "status": null,
-  "discussion": null
+  "year": 2026,
+  "status": "open",
+  "discussion": {
+    "id": "D_kwDOVVzbCc4ArrZu",
+    "number": 4,
+    "url": "https://github.com/danieleparazza/frati-patchatori/discussions/4"
+  }
 }
